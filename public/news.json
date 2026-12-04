@@ -1,286 +1,97 @@
 {
-  "updatedAt": "2026-12-04T17:59:39.412783+00:00",
-  "count": 144,
+  "updatedAt": "2026-12-04T19:11:32.899808+00:00",
+  "count": 120,
   "items": [
     {
-      "title": "Helmet Painters – CKN | CanadianKartingNews.com | Because Karting is a way of Life!",
-      "summary": "Canadian Karting News",
-      "body": "",
-      "url": "https://www.canadiankartingnews.com/category/features/helmet-painters/",
-      "source": "Canadian Karting News - Press Releases",
-      "published": "2026-12-04T17:59:39.412683+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "https://www.canadiankartingnews.com/wp-content/uploads/2013/10/13-10-29-jcd-lyons.jpg",
-      "sources": [],
-      "id": "pr-aa3323b0420457",
-      "tag": "PRESS RELEASE"
-    },
-    {
-      "title": "Driver Blogs – CKN | CanadianKartingNews.com | Because Karting is a way of Life!",
-      "summary": "Canadian Karting News",
-      "body": "",
-      "url": "https://www.canadiankartingnews.com/category/news/driver-blogs/",
-      "source": "Canadian Karting News - Press Releases",
-      "published": "2026-12-04T17:59:38.896992+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "https://www.canadiankartingnews.com/wp-content/uploads/2022/06/290915199_762031708314711_5933669393859594642_n-1-1000x600.jpg",
-      "sources": [],
-      "id": "pr-6e6041223b6cc3",
-      "tag": "PRESS RELEASE"
-    },
-    {
-      "title": "CKN Chatter – CKN | CanadianKartingNews.com | Because Karting is a way of Life!",
-      "summary": "Canadian Karting News",
-      "body": "",
-      "url": "https://www.canadiankartingnews.com/category/features/ckn-chatter/",
-      "source": "Canadian Karting News - Press Releases",
-      "published": "2026-12-04T17:59:38.730168+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "https://www.canadiankartingnews.com/wp-content/uploads/2024/05/CKN_04054-1000x600.jpg",
-      "sources": [],
-      "id": "pr-7219ef715615db",
-      "tag": "PRESS RELEASE"
-    },
-    {
-      "title": "CKN Karting Directory: Tracks – CKN | CanadianKartingNews.com | Because Karting is a way of Life!",
-      "summary": "Canadian Karting News",
-      "body": "",
-      "url": "https://www.canadiankartingnews.com/ckn-track-directory/",
-      "source": "Canadian Karting News - Press Releases",
-      "published": "2026-12-04T17:59:38.555905+00:00",
+      "title": "Deutsche Kart Meisterschaft 2021 – Ampfing : results - Kartcom",
+      "summary": "Deutsche Kart Meisterschaft 2021 – Ampfing :",
+      "url": "https://www.kartcom.com/competitions/2021/1532477-deutsche-kart-meisterschaft/results/?race=10778&heat=57230",
+      "source": "Kartcom",
+      "published": "2026-12-04T18:12:42+00:00",
       "country": "Global",
       "continent": "Global",
       "image": "",
       "sources": [],
-      "id": "pr-a8a446df06e74e",
-      "tag": "PRESS RELEASE"
+      "id": "f67b673a7d6643",
+      "tag": "LIVE"
     },
     {
-      "title": "CKN Karting Directory: Dealers – CKN | CanadianKartingNews.com | Because Karting is a way of Life!",
-      "summary": "Canadian Karting News",
-      "body": "",
-      "url": "https://www.canadiankartingnews.com/ckn-dealer-directory/",
-      "source": "Canadian Karting News - Press Releases",
-      "published": "2026-12-04T17:59:37.880561+00:00",
+      "title": "Vote - Awards 2026 - FIA Karting",
+      "summary": "Vote",
+      "url": "https://www.fiakarting.com/vote",
+      "source": "FIA Karting",
+      "published": "2026-12-04T17:08:01+00:00",
+      "country": "Global",
+      "continent": "Global",
+      "image": "https://www.fiakarting.com/assets/images/share-image.png",
+      "sources": [],
+      "id": "758a75159e3086",
+      "tag": "LIVE"
+    },
+    {
+      "title": "Cup Karts North America Winter Nationals Set for January 1-3 in Jacksonville",
+      "summary": "The sixth edition of the Cup Karts North America Winter Nationals is set to take place on January 1-3, 2027, hosted by Cup Karts South. The 103rd Street Sports Complex in Jacksonville, Florida – home of the North Florida Kart Club –will be the location that opens the 2027 season for the organization as the […] The post Cup Karts North America Winter Nationals Set for January 1-3 in Jacksonville appeared first on eKartingNews .",
+      "url": "https://www.ekartingnews.com/2026/12/04/cup-karts-north-america-winter-nationals-set-for-january-1-3-in-jacksonville/?utm_source=rss&utm_medium=rss&utm_campaign=cup-karts-north-america-winter-nationals-set-for-january-1-3-in-jacksonville",
+      "source": "eKartingNews",
+      "published": "2026-12-04T13:35:48+00:00",
+      "country": "United States",
+      "continent": "North America",
+      "image": "",
+      "sources": [],
+      "id": "15fe3365dd27d9",
+      "tag": "LIVE"
+    },
+    {
+      "title": "Who is Atiqa Mir? Meet the Indian Karting Racer Who Became First Asian to Win FIA Rising Stars 2026 - Jagran Josh",
+      "summary": "Who is Atiqa Mir?",
+      "url": "https://www.jagranjosh.com/general-knowledge/atiqa-mir-meet-the-indian-karting-racer-who-became-first-asian-to-win-fia-rising-stars-2026-1820014461-1",
+      "source": "Jagran Josh",
+      "published": "2026-12-04T11:25:51+00:00",
+      "country": "India",
+      "continent": "Asia",
+      "image": "https://img.jagranjosh.com/images/2026/12/04/template/image/Atiqa-Mir--1796382379328.webp",
+      "sources": [],
+      "id": "d20b399fbe3076",
+      "tag": "LIVE"
+    },
+    {
+      "title": "Clyde fair and go-kart race to lose city funding in budget cuts - Fremont News-Messenger",
+      "summary": "Clyde",
+      "url": "https://www.thenews-messenger.com/story/news/local/2026/12/04/clyde-budget-cuts-hit-services-fair/93070644007/",
+      "source": "Fremont News-Messenger",
+      "published": "2026-12-04T10:12:00+00:00",
       "country": "Global",
       "continent": "Global",
       "image": "",
       "sources": [],
-      "id": "pr-95cc03cc5bc9a0",
-      "tag": "PRESS RELEASE"
+      "id": "b95d78de8e3a3d",
+      "tag": "LIVE"
     },
     {
-      "title": "CKN Karting Directory: Kart Clubs – CKN | CanadianKartingNews.com | Because Karting is a way of Life!",
-      "summary": "Canadian Karting News",
-      "body": "",
-      "url": "https://www.canadiankartingnews.com/ckn-club-directory/",
-      "source": "Canadian Karting News - Press Releases",
-      "published": "2026-12-04T17:59:37.706751+00:00",
-      "country": "Global",
-      "continent": "Global",
+      "title": "Clyde fair and go-kart race to lose city funding in budget cuts - Lexington Herald Leader",
+      "summary": "Clyde",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5XZUIyaXExemhESnVNaWJTLVpqWm5HQ1pkMnJGUDdvMGNaNjJ6MVpsSTgxYjlqTlgxa3NadDgxZ254SHVia3E2MnJGOVBVQVN4ZnNNTTI1cEdPMlFheDJmUk5Pbk5zTDlTTEoxZ2U3cDBNa1JJV0pJdjJaY2gzUQ?oc=5",
+      "source": "Lexington Herald Leader",
+      "published": "2026-12-04T10:12:00+00:00",
+      "country": "United Kingdom",
+      "continent": "Europe",
       "image": "",
       "sources": [],
-      "id": "pr-d54e92ecf7a4a4",
-      "tag": "PRESS RELEASE"
+      "id": "92ba7ad96c151b",
+      "tag": "LIVE"
     },
     {
-      "title": "CKN Karting Directory: Dealers – CKN | CanadianKartingNews.com | Because Karting is a way of Life!",
-      "summary": "Canadian Karting News",
-      "body": "",
-      "url": "https://www.canadiankartingnews.com/ckn-dealer-directory/",
-      "source": "Canadian Karting News - Press Releases",
-      "published": "2026-12-04T17:59:37.054244+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "",
+      "title": "2027 AKC CHAMPIONSHIP SPORTING REGULATIONS PUBLISHED - Karting Australia",
+      "summary": "2027",
+      "url": "https://www.karting.net.au/2027-akc-championship-sporting-regulations-published/",
+      "source": "Karting Australia",
+      "published": "2026-12-04T09:18:54+00:00",
+      "country": "Australia",
+      "continent": "Oceania",
+      "image": "https://kartingaustralia.mymedia.delivery/2048x1365/p/o/wp-content/uploads/2026/03/2026_AKC_Rd1_PaceImages_00015-Social.jpg",
       "sources": [],
-      "id": "pr-95cc03cc5bc9a0",
-      "tag": "PRESS RELEASE"
-    },
-    {
-      "title": "Features – CKN | CanadianKartingNews.com | Because Karting is a way of Life!",
-      "summary": "Canadian Karting News",
-      "body": "",
-      "url": "https://www.canadiankartingnews.com/category/features/",
-      "source": "Canadian Karting News - Press Releases",
-      "published": "2026-12-04T17:59:36.034706+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "https://www.canadiankartingnews.com/wp-content/uploads/2026/05/KSP_538_4891-1000x600.jpg",
-      "sources": [],
-      "id": "pr-0d71d62a74bdbb",
-      "tag": "PRESS RELEASE"
-    },
-    {
-      "title": "Eastern Canada – CKN | CanadianKartingNews.com | Because Karting is a way of Life!",
-      "summary": "Canadian Karting News",
-      "body": "",
-      "url": "https://www.canadiankartingnews.com/category/region/eastern-canada/",
-      "source": "Canadian Karting News - Press Releases",
-      "published": "2026-12-04T17:59:35.868591+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "https://www.canadiankartingnews.com/wp-content/uploads/2025/02/2025-JDA-Logo-1000x600.jpg",
-      "sources": [],
-      "id": "pr-b8d9ebb01d7459",
-      "tag": "PRESS RELEASE"
-    },
-    {
-      "title": "Western Canada – CKN | CanadianKartingNews.com | Because Karting is a way of Life!",
-      "summary": "Canadian Karting News",
-      "body": "",
-      "url": "https://www.canadiankartingnews.com/category/region/western-canada/",
-      "source": "Canadian Karting News - Press Releases",
-      "published": "2026-12-04T17:59:34.768487+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "https://www.canadiankartingnews.com/wp-content/uploads/2026/08/26-08-11-dowler-1000x600.jpg",
-      "sources": [],
-      "id": "pr-b7d61106cb361f",
-      "tag": "PRESS RELEASE"
-    },
-    {
-      "title": "Quebec – CKN | CanadianKartingNews.com | Because Karting is a way of Life!",
-      "summary": "Canadian Karting News",
-      "body": "",
-      "url": "https://www.canadiankartingnews.com/category/region/quebec/",
-      "source": "Canadian Karting News - Press Releases",
-      "published": "2026-12-04T17:59:34.089404+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "https://www.canadiankartingnews.com/wp-content/uploads/2026/11/26-COUPE3-CKN-13875-1000x600.jpg",
-      "sources": [],
-      "id": "pr-674307fdc788d4",
-      "tag": "PRESS RELEASE"
-    },
-    {
-      "title": "Ontario – CKN | CanadianKartingNews.com | Because Karting is a way of Life!",
-      "summary": "Canadian Karting News",
-      "body": "",
-      "url": "https://www.canadiankartingnews.com/category/region/ontario/",
-      "source": "Canadian Karting News - Press Releases",
-      "published": "2026-12-04T17:59:33.922487+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "https://www.canadiankartingnews.com/wp-content/uploads/2023/06/Cup-Karts-Canada-blacktires-1000x600.jpg",
-      "sources": [],
-      "id": "pr-c7f7b598ff9f99",
-      "tag": "PRESS RELEASE"
-    },
-    {
-      "title": "Region – CKN | CanadianKartingNews.com | Because Karting is a way of Life!",
-      "summary": "Canadian Karting News",
-      "body": "",
-      "url": "https://www.canadiankartingnews.com/category/region/",
-      "source": "Canadian Karting News - Press Releases",
-      "published": "2026-12-04T17:59:33.717447+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "https://www.canadiankartingnews.com/wp-content/uploads/2026/11/26-COUPE3-CKN-13875-1000x600.jpg",
-      "sources": [],
-      "id": "pr-dedc6122f6a558",
-      "tag": "PRESS RELEASE"
-    },
-    {
-      "title": "International News – CKN | CanadianKartingNews.com | Because Karting is a way of Life!",
-      "summary": "Canadian Karting News",
-      "body": "",
-      "url": "https://www.canadiankartingnews.com/category/news/international/",
-      "source": "Canadian Karting News - Press Releases",
-      "published": "2026-12-04T17:59:33.538879+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "https://www.canadiankartingnews.com/wp-content/uploads/2026/11/26-RMCGF-CKN-8320-1000x600.jpg",
-      "sources": [],
-      "id": "pr-58b6400e22e06d",
-      "tag": "PRESS RELEASE"
-    },
-    {
-      "title": "Press Releases – CKN | CanadianKartingNews.com | Because Karting is a way of Life!",
-      "summary": "Canadian Karting News",
-      "body": "",
-      "url": "https://www.canadiankartingnews.com/category/news/releases/",
-      "source": "Canadian Karting News - Press Releases",
-      "published": "2026-12-04T17:59:33.322481+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "https://www.canadiankartingnews.com/wp-content/uploads/2025/01/PFAFF-KARTSPORT-1000x600.jpg",
-      "sources": [],
-      "id": "pr-7bd09c86e8f6d3",
-      "tag": "PRESS RELEASE"
-    },
-    {
-      "title": "Club News – CKN | CanadianKartingNews.com | Because Karting is a way of Life!",
-      "summary": "Canadian Karting News",
-      "body": "",
-      "url": "https://www.canadiankartingnews.com/category/news/club-news/",
-      "source": "Canadian Karting News - Press Releases",
-      "published": "2026-12-04T17:59:33.140381+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "https://www.canadiankartingnews.com/wp-content/uploads/2026/10/8AA89FA5-A85D-466C-B25C-4D4022A63FA7-1000x600.png",
-      "sources": [],
-      "id": "pr-216e4c7f3fb3b0",
-      "tag": "PRESS RELEASE"
-    },
-    {
-      "title": "Latest News – CKN | CanadianKartingNews.com | Because Karting is a way of Life!",
-      "summary": "Canadian Karting News",
-      "body": "",
-      "url": "https://www.canadiankartingnews.com/category/news/latest-news/",
-      "source": "Canadian Karting News - Press Releases",
-      "published": "2026-12-04T17:59:32.461363+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "https://www.canadiankartingnews.com/wp-content/uploads/2026/11/26-RMCGF-CKN-8320-1000x600.jpg",
-      "sources": [],
-      "id": "pr-bdbface67175df",
-      "tag": "PRESS RELEASE"
-    },
-    {
-      "title": "News – CKN | CanadianKartingNews.com | Because Karting is a way of Life!",
-      "summary": "Canadian Karting News",
-      "body": "",
-      "url": "https://www.canadiankartingnews.com/category/news/",
-      "source": "Canadian Karting News - Press Releases",
-      "published": "2026-12-04T17:59:31.341774+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "https://www.canadiankartingnews.com/wp-content/uploads/2026/11/26-RMCGF-CKN-8320-1000x600.jpg",
-      "sources": [],
-      "id": "pr-1e5f7a72218e3d",
-      "tag": "PRESS RELEASE"
-    },
-    {
-      "title": "Store – CKN | CanadianKartingNews.com | Because Karting is a way of Life!",
-      "summary": "Canadian Karting News",
-      "body": "",
-      "url": "https://www.canadiankartingnews.com/store/",
-      "source": "Canadian Karting News - Press Releases",
-      "published": "2026-12-04T17:59:31.162333+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "",
-      "sources": [],
-      "id": "pr-a73c9d4b850f7d",
-      "tag": "PRESS RELEASE"
-    },
-    {
-      "title": "CKN | CanadianKartingNews.com | Because Karting is a way of Life! - Canadian Karting News",
-      "summary": "Canadian Karting News",
-      "body": "",
-      "url": "https://www.canadiankartingnews.com/",
-      "source": "Canadian Karting News - Press Releases",
-      "published": "2026-12-04T17:59:30.986420+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "",
-      "sources": [],
-      "id": "pr-055d15a8e69729",
-      "tag": "PRESS RELEASE"
+      "id": "ff7b46cdf1d32f",
+      "tag": "LIVE"
     },
     {
       "title": "Organisers: the karting season in figures - Kartcom",
@@ -319,19 +130,6 @@
       "image": "",
       "sources": [],
       "id": "1a2e9f78799352",
-      "tag": "LIVE"
-    },
-    {
-      "title": "FIA Karting World Championship 2026 at La Conca – results - Kartcom",
-      "summary": "FIA Karting World Championship 2026 at La Conca –",
-      "url": "https://www.kartcom.com/pt-pt/competitions/2026/1782204-world-karting-championship/results/?race=10515&heat=54618",
-      "source": "Kartcom",
-      "published": "2026-12-03T19:52:59+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "",
-      "sources": [],
-      "id": "ff4a85c3272c30",
       "tag": "LIVE"
     },
     {
@@ -465,19 +263,6 @@
       "tag": "LIVE"
     },
     {
-      "title": "National Series Karting 2026 – Plessé : results - Kartcom",
-      "summary": "National Series Karting 2026 – Plessé :",
-      "url": "https://www.kartcom.com/competitions/2026/1784726-national-series-karting/results?race=10478&heat=54193&pilot_id=19853",
-      "source": "Kartcom",
-      "published": "2026-12-03T04:40:21+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "",
-      "sources": [],
-      "id": "8e555d34ee7a39",
-      "tag": "LIVE"
-    },
-    {
       "title": "Go-Kart Race Track one step closer to returning to Eastanollee - WNEG Radio",
       "summary": "Go-Kart",
       "url": "https://wnegradio.com/go-kart-race-track-one-step-closer-to-returning-to-eastanollee/",
@@ -556,6 +341,19 @@
       "tag": "LIVE"
     },
     {
+      "title": "Beatzone Boys to Make Their Official Concert Debut at Andretti Indoor Karting & Games This Sunday, December 6 - EIN News",
+      "summary": "Beatzone Boys to Make Their Official Concert Debut at Andretti Indoor Karting & Games This Sunday,",
+      "url": "https://www.einnews.com/pr_news/960109064/beatzone-boys-to-make-their-official-concert-debut-at-andretti-indoor-karting-games-this-sunday-december-6",
+      "source": "EIN News",
+      "published": "2026-12-01T21:56:00+00:00",
+      "country": "Global",
+      "continent": "Global",
+      "image": "",
+      "sources": [],
+      "id": "9192dfe6533ad6",
+      "tag": "LIVE"
+    },
+    {
       "title": "Viktor Gustafsson: “My goal is to leave my mark on karting” - Karting Magazine",
       "summary": "Viktor Gustafsson: “My goal is to leave my mark on karting”",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ0xQVnNnUFg1aWkxUG9CQUJ5bzhvQ2p0dDFmNVlDOGt1Z1JHQ3VzTnkxeGF0X1dVQUc1d2VYUlZkSVV6RW9KZjFyUFNIVEQwV3UtRUNtRm9DMWxuT2U2cU5rUXF1NzZ0UUpQSDJXT1R2TjVqTWtUYk1tUks4dmR6ZWxCZjhKc2R6RXliS0R0dE1WWFlOMFVlNA?oc=5",
@@ -569,11 +367,24 @@
       "tag": "LIVE"
     },
     {
-      "title": "United States Pro Kart Series Offering 2027 Season Pass",
-      "summary": "The United States Pro Kart Series would like to thank all those who raced with us in 2026 for making it an excellent season. There were some great battles on track this year and championships that went down to the wire. This may go down in history as the wettest USPKS season on record, but […] The post United States Pro Kart Series Offering 2027 Season Pass appeared first on eKartingNews .",
-      "url": "https://www.ekartingnews.com/2026/12/01/united-states-pro-kart-series-offering-2027-season-pass/?utm_source=rss&utm_medium=rss&utm_campaign=united-states-pro-kart-series-offering-2027-season-pass",
+      "title": "D’Ascoli and Modena Kart once again in the spotlight in OK-N Junior - Kartcom",
+      "summary": "D’Ascoli",
+      "url": "https://www.kartcom.com/en/pressrel/dascoli-and-modena-kart-once-again-in-the-spotlight-in-ok-n-junior/",
+      "source": "Kartcom",
+      "published": "2026-12-01T17:30:21+00:00",
+      "country": "Global",
+      "continent": "Global",
+      "image": "",
+      "sources": [],
+      "id": "6cd0e579218fa1",
+      "tag": "LIVE"
+    },
+    {
+      "title": "United States Pro Kart Series Offering 2027 Season Pass - eKartingNews",
+      "summary": "United",
+      "url": "https://www.ekartingnews.com/2026/12/01/united-states-pro-kart-series-offering-2027-season-pass/",
       "source": "eKartingNews",
-      "published": "2026-12-01T14:27:26+00:00",
+      "published": "2026-12-01T14:46:36+00:00",
       "country": "United States",
       "continent": "North America",
       "image": "",
@@ -583,7 +394,7 @@
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZYm14ZmQ1NWUxUEZkTzlaUUwyaWRISmVIY1ZiLS1KNUc2TDdhOFJpbnU5ZmFDNk1KUmw5V1ZnSC00cElxNzlTdTZ3?oc=5"
         }
       ],
-      "id": "0aa0b7a508fa82",
+      "id": "e843221791723e",
       "tag": "LIVE"
     },
     {
@@ -740,6 +551,19 @@
       "image": "",
       "sources": [],
       "id": "3492a356ff7b19",
+      "tag": "LIVE"
+    },
+    {
+      "title": "SEGA Partners With Little Lion On IRL Sonic The Hedgehog Karting - Bleeding Cool News",
+      "summary": "SEGA",
+      "url": "https://bleedingcool.com/pop-culture/sega-partners-with-little-lion-on-irl-sonic-the-hedgehog-karting/",
+      "source": "Bleeding Cool News",
+      "published": "2026-11-29T03:32:08+00:00",
+      "country": "Global",
+      "continent": "Global",
+      "image": "https://bleedingcool.com/wp-content/uploads/2026/11/SEGA-x-Little-Lion-Entertainment-2000x1125.jpg",
+      "sources": [],
+      "id": "fd0d434cb4a80b",
       "tag": "LIVE"
     },
     {
@@ -938,19 +762,6 @@
       "tag": "LIVE"
     },
     {
-      "title": "Huge new Skyline cable car and downhill karting tourist attraction takes shape in Swansea - Wales Online",
-      "summary": "Huge",
-      "url": "https://www.walesonline.co.uk/news/wales-news/huge-new-skyline-cable-car-34964564",
-      "source": "Wales Online",
-      "published": "2026-11-25T14:26:00+00:00",
-      "country": "United Kingdom",
-      "continent": "Europe",
-      "image": "https://i2-prod.walesonline.co.uk/article34964719.ece/ALTERNATES/s1200d/0_RD_SWA_251126skyline_02.jpg",
-      "sources": [],
-      "id": "c5c49066af38f6",
-      "tag": "LIVE"
-    },
-    {
       "title": "Cup Karts North America Announces 2027 Summer Nationals to LOK",
       "summary": "When it comes to planning the CKNA National schedule, there are a few givens. Grands will most certainly always be at New Castle. What other track could handle the insane fields and acres of parking? The situation is similar for Spring Nationals at Charlotte as that race continues to grow to the point that we […] The post Cup Karts North America Announces 2027 Summer Nationals to LOK appeared first on eKartingNews .",
       "url": "https://www.ekartingnews.com/2026/11/25/cup-karts-north-america-announces-2027-summer-nationals-to-lok/?utm_source=rss&utm_medium=rss&utm_campaign=cup-karts-north-america-announces-2027-summer-nationals-to-lok",
@@ -977,6 +788,19 @@
       "tag": "LIVE"
     },
     {
+      "title": "Karting group brings racetrack thrills to disabled and underprivileged - Greater Birmingham Chambers of Commerce",
+      "summary": "Karting",
+      "url": "https://www.greaterbirminghamchambers.com/resource/karting-group-brings-racetrack-thrills-to-disabled-and-underprivileged.html",
+      "source": "Greater Birmingham Chambers of Commerce",
+      "published": "2026-11-25T11:32:44+00:00",
+      "country": "Global",
+      "continent": "Global",
+      "image": "https://www.greaterbirminghamchambers.com/static/2892dc3e-2dc8-406b-af8f03cc533adc3d/opengraphimage_83f4e8796336604b59d7216d0ecd81a5_4a7c7e45a350/LichTam-Go-Karting.jpg",
+      "sources": [],
+      "id": "1d625dad8239c4",
+      "tag": "LIVE"
+    },
+    {
       "title": "Samantha Busch 'scared, proud' as 4-year-old daughter drives go-kart for first time - USA Today",
       "summary": "Samantha Busch 'scared,",
       "url": "https://www.usatoday.com/story/sports/nascar/2026/11/25/kyle-busch-daughter-lennix-races-go-karts/92965282007/",
@@ -987,19 +811,6 @@
       "image": "",
       "sources": [],
       "id": "35958ca2725e2a",
-      "tag": "LIVE"
-    },
-    {
-      "title": "Lennix Busch tests kart for the first time, okay after \"pretty big\" crash - Motorsport.com",
-      "summary": "Lennix Busch tests kart for the first time, okay after \"pretty big\"",
-      "url": "https://www.motorsport.com/nascar-cup/news/lennix-busch-tests-race-car-for-first-time-all-smiles-despite-crash/10877574/",
-      "source": "Motorsport.com",
-      "published": "2026-11-25T08:00:00+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "https://cdn-1.motorsport.com/images/amp/YMXbNEG2/s6/kyle-busch-s-son-brexton-busch.jpg",
-      "sources": [],
-      "id": "a41422663de0be",
       "tag": "LIVE"
     },
     {
@@ -1029,24 +840,11 @@
       "tag": "LIVE"
     },
     {
-      "title": "National Indoor Kart Championship at Batesville Civic Center - The Oxford Eagle",
-      "summary": "National",
-      "url": "https://oxfordeagle.com/2026/11/24/national-indoor-kart-championship-at-batesville-civic-center/",
-      "source": "The Oxford Eagle",
-      "published": "2026-11-24T17:32:24+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "https://oxfordeagle.com/wp-content/uploads/sites/38/2026/11/928890566_122140451865470217_2110448642169663566_n.jpg?w=720",
-      "sources": [],
-      "id": "29b8d81b2e1057",
-      "tag": "LIVE"
-    },
-    {
-      "title": "ROK Cup USA Confirms Orlando Kart Center for Rounds Two and Three of the 2027 Florida Winter Tour",
-      "summary": "ROK Cup USA is pleased to confirm that Orlando Kart Center will host Rounds 2 and 3 of the 2027 Florida Winter Tour (FWT). The Central Florida facility will welcome the series on February 26–28 and March 12–14, 2027, completing the three-round championship that opens January 22–24 at historic Sebring International Raceway. 2027 Florida Winter […] The post ROK Cup USA Confirms Orlando Kart Center for Rounds Two and Three of the 2027 Florida Winter Tour appeared first on eKartingNews .",
-      "url": "https://www.ekartingnews.com/2026/11/24/rok-cup-usa-confirms-orlando-kart-center-for-rounds-two-and-three-of-the-2027-florida-winter-tour/?utm_source=rss&utm_medium=rss&utm_campaign=rok-cup-usa-confirms-orlando-kart-center-for-rounds-two-and-three-of-the-2027-florida-winter-tour",
+      "title": "ROK Cup USA Confirms Orlando Kart Center for Rounds Two and Three of the 2027 Florida Winter Tour - eKartingNews",
+      "summary": "ROK",
+      "url": "https://www.ekartingnews.com/2026/11/24/rok-cup-usa-confirms-orlando-kart-center-for-rounds-two-and-three-of-the-2027-florida-winter-tour/",
       "source": "eKartingNews",
-      "published": "2026-11-24T15:40:11+00:00",
+      "published": "2026-11-24T15:51:13+00:00",
       "country": "United States",
       "continent": "North America",
       "image": "",
@@ -1056,20 +854,7 @@
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORVpISnBiSDRjTlZBSFJCVWt1UTBrVEVCUUY2dDJRcEpjV2VHQjdBUnRRTHZvQmtzVWtYMHVqWFVzVEtFd25hUmZyQ1NZTTRtQWUxRW5XV0dKRGtycldMblpwdGtkazkwbnBGZTVPUDRFZ3ZaUGRRcUpEM2RpbnNHMk9BQnI2RXZsdGlpejFpLVBZcVRZeERNZDBnczlQVUEtaEFoR2llNTVjQWU2Q1hlY2xNZGg?oc=5"
         }
       ],
-      "id": "85042a509404b0",
-      "tag": "LIVE"
-    },
-    {
-      "title": "Private Equity enters the paddock: what does it mean for Karting? - Karting Magazine",
-      "summary": "Private Equity enters the paddock: what does it mean for Karting?",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZEhwMzJhbUZGOGdXM01pZjFHU2p3a2pGZ1ZpZ3N3Vk9mV1p6RC10cGxkdlU2RVFud2pTTUU4Y3Q0UFlKdFNlbnhPS21ObERrX2FYYkx1RDc1RmN5dGh0bnJUa2FUT2NoTWxxZl9qMTNTWE1UTi1lZVVPaThfeGlwNEo5b041dVp5bENUV1psRkw3X2dqT1ZMa3JvRnEycnhJalE?oc=5",
-      "source": "Karting Magazine",
-      "published": "2026-11-24T14:25:07+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "",
-      "sources": [],
-      "id": "2757f0e83ca6f9",
+      "id": "27731436c04953",
       "tag": "LIVE"
     },
     {
@@ -1083,32 +868,6 @@
       "image": "",
       "sources": [],
       "id": "b674b675503f77",
-      "tag": "LIVE"
-    },
-    {
-      "title": "Verstappen vs Russell: A 15-year rivalry that goes back to karting - The Telegraph",
-      "summary": "Verstappen vs Russell:",
-      "url": "https://www.telegraph.co.uk/formula-1/2026/11/24/george-russell-max-verstappen-15-year-rivalry-karting-f1/",
-      "source": "The Telegraph",
-      "published": "2026-11-24T08:00:00+00:00",
-      "country": "United Kingdom",
-      "continent": "Europe",
-      "image": "https://www.telegraph.co.uk/content/dam/formula-1/2026/11/24/TELEMMGLPICT000512839530_17955191988570_trans_NvBQzQNjv4BqB1hv6Y8HU52iuoXtIM681JMok23Aoks76Sf31VN0bGc.jpeg?impolicy=OG-Standard",
-      "sources": [],
-      "id": "5900c79492ddf4",
-      "tag": "LIVE"
-    },
-    {
-      "title": "Swimming with the sharks: A RMC Karting Experience - evo India",
-      "summary": "Swimming with the sharks:",
-      "url": "https://www.evoindia.com/article/swimming-with-the-sharks-a-rmc-karting-experience",
-      "source": "evo India",
-      "published": "2026-11-24T08:00:00+00:00",
-      "country": "India",
-      "continent": "Asia",
-      "image": "",
-      "sources": [],
-      "id": "42579879872101",
       "tag": "LIVE"
     },
     {
@@ -1138,37 +897,6 @@
       "tag": "LIVE"
     },
     {
-      "title": "Soaking Wet Finals for Second Round of the WSK Final Cup in Lonato",
-      "summary": "Rain arrived at South Garda Karting to make the final phase of the second round of the WSK Final Cup even more challenging, delivering several surprising results that made this weekend—marked by an exceptional participation of 400 drivers from 61 nations, featuring the leading names in international karting racing for major factory teams and top […] The post Soaking Wet Finals for Second Round of the WSK Final Cup in Lonato appeared first on eKartingNews .",
-      "url": "https://www.ekartingnews.com/2026/11/23/soaking-wet-finals-for-second-round-of-the-wsk-final-cup-in-lonato/?utm_source=rss&utm_medium=rss&utm_campaign=soaking-wet-finals-for-second-round-of-the-wsk-final-cup-in-lonato",
-      "source": "eKartingNews",
-      "published": "2026-11-23T15:08:39+00:00",
-      "country": "United States",
-      "continent": "North America",
-      "image": "",
-      "sources": [],
-      "id": "03feb086ddc045",
-      "tag": "LIVE"
-    },
-    {
-      "title": "Jezierski and Bowen Win FIA Karting Arrive and Drive World Cup - eKartingNews",
-      "summary": "Jezierski",
-      "url": "https://www.ekartingnews.com/2026/11/23/jezierski-and-bowen-win-fia-karting-arrive-and-drive-world-cup/",
-      "source": "eKartingNews",
-      "published": "2026-11-23T14:06:26+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "",
-      "sources": [
-        {
-          "source": "Karting Magazine",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcDFZTjFZeTgyMjhSbzJtTnpRUjFjLXIzTkhxeU9nam1jck1mYWo3cThUYVBoaC16MUxFekVBZ1QyNGFPVXQ2Vkg0SzVES1I4LWg2ZHhmcl9zS1Nwc3E0V01PRURIRG5OTXdDeEM5MGFZR2xYQ0RxVk0yRnNEalhnbnpQZWxQOG1OYk54Ym9rcy1tdC1ueE9YeEhMdF9XdnhZ?oc=5"
-        }
-      ],
-      "id": "cfa0f3c86ee17b",
-      "tag": "LIVE"
-    },
-    {
       "title": "SuperNationals - Las Vegas: karting news and articles (page 8) - Kartcom",
       "summary": "SuperNationals - Las Vegas: karting news and articles (page 8)",
       "url": "https://www.kartcom.com/en/news/tag/supernationals-las-vegas-en/page/8/",
@@ -1179,6 +907,19 @@
       "image": "",
       "sources": [],
       "id": "ef8fb417477ffa",
+      "tag": "LIVE"
+    },
+    {
+      "title": "Kart Republic Strengthens U.S. Presence with Kart Mega Store - eKartingNews",
+      "summary": "Kart",
+      "url": "https://www.ekartingnews.com/2026/11/20/kart-republic-strengthens-u-s-presence-with-kart-mega-store/",
+      "source": "eKartingNews",
+      "published": "2026-11-20T20:39:17+00:00",
+      "country": "United States",
+      "continent": "North America",
+      "image": "",
+      "sources": [],
+      "id": "ded06ff78f7e43",
       "tag": "LIVE"
     },
     {
@@ -1249,14 +990,14 @@
     {
       "title": "Leicestershire heart surgery survivor, 11, wins national karting crown at Silverstone - BBC",
       "summary": "Leicestershire heart surgery survivor, 11,",
-      "url": "https://www.bbc.co.uk/news/articles/cw053g80d9d0o",
+      "url": "https://www.bbc.com/news/articles/cw053g80d9d0o",
       "source": "BBC",
       "published": "2026-11-17T08:00:00+00:00",
       "country": "United Kingdom",
       "continent": "Europe",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/258e/live/13f0c730-e26f-11f1-b19c-7b42f37bea48.jpg",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/258e/live/13f0c730-e26f-11f1-b19c-7b42f37bea48.jpg",
       "sources": [],
-      "id": "2a5001de5504d0",
+      "id": "8c3909a6e1655d",
       "tag": "LIVE"
     },
     {
@@ -1283,6 +1024,19 @@
       "image": "https://www.iamekarting.com/assets/img/og-image.jpg",
       "sources": [],
       "id": "01ad6996c45025",
+      "tag": "LIVE"
+    },
+    {
+      "title": "Beloved teen kart racer dies after surgery complications - Adelaide Now",
+      "summary": "Beloved",
+      "url": "https://www.adelaidenow.com.au/health/family-health/childrens-health/teenage-gokart-racer-lewis-harrison-dies-after-surgery-complications-in-adelaide/news-story/a28db5dc98c46d1f8ca656257934d7e7",
+      "source": "Adelaide Now",
+      "published": "2026-11-15T08:00:00+00:00",
+      "country": "Australia",
+      "continent": "Oceania",
+      "image": "",
+      "sources": [],
+      "id": "4d76152c58ae41",
       "tag": "LIVE"
     },
     {
@@ -1377,16 +1131,16 @@
       "tag": "LIVE"
     },
     {
-      "title": "Championship Standings 2026 - United States Pro Kart Series",
-      "summary": "Championship",
-      "url": "https://www.uspks.com/results/standings/",
-      "source": "United States Pro Kart Series",
-      "published": "2026-11-13T19:33:41+00:00",
-      "country": "United States",
-      "continent": "North America",
-      "image": "https://www.uspks.com/assets/og-uspks.jpg",
+      "title": "Abby vs. Shini: Silverstone Karting Challenge | Blue Peter challenge - BBC",
+      "summary": "Abby vs. Shini: Silverstone Karting Challenge |",
+      "url": "https://www.bbc.co.uk/cbbc/watch/bp-silverstone-kart-racing",
+      "source": "BBC",
+      "published": "2026-11-13T17:40:44+00:00",
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "image": "https://ichef.bbci.co.uk/ace/branded_bbc/1200/childrens/childrens-binarystore/cbbc/bp-karting-v4.jpg",
       "sources": [],
-      "id": "bc9b07a74f2a9d",
+      "id": "d6dfe0a584af9e",
       "tag": "LIVE"
     },
     {
@@ -1413,19 +1167,6 @@
       "image": "https://atlas-cms.s3.eu-west-1.amazonaws.com/motorsport-wordpress/2026/11/Podium-Photo.jpg",
       "sources": [],
       "id": "392cbb22afc527",
-      "tag": "LIVE"
-    },
-    {
-      "title": "F1 driver George Russell launches karting academy at Silverstone - BBC",
-      "summary": "F1",
-      "url": "https://www.bbc.co.uk/news/articles/c6742j2z3plko",
-      "source": "BBC",
-      "published": "2026-11-13T08:00:00+00:00",
-      "country": "United Kingdom",
-      "continent": "Europe",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/81e7/live/2fc44860-de87-11f1-b88b-3f1671ea859d.jpg",
-      "sources": [],
-      "id": "53b9eb11f7e7fd",
       "tag": "LIVE"
     },
     {
@@ -1559,6 +1300,19 @@
       "tag": "LIVE"
     },
     {
+      "title": "Birthday boy Freddie reaches British Karting Championships final - Barnsley Chronicle",
+      "summary": "Birthday",
+      "url": "https://www.barnsleychronicle.com/article/37288/birthday-boy-freddie-reaches-british-karting-championships-final",
+      "source": "Barnsley Chronicle",
+      "published": "2026-11-08T08:00:00+00:00",
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "image": "",
+      "sources": [],
+      "id": "6960d1b5e1ff5c",
+      "tag": "LIVE"
+    },
+    {
       "title": "11 Best Go-Karting Tracks in Sydney: Indoor & Outdoor Circuits - Man of Many",
       "summary": "11 Best Go-Karting Tracks in Sydney:",
       "url": "https://manofmany.com/entertainment/best-go-karting-sydney",
@@ -1611,20 +1365,6 @@
       "tag": "LIVE"
     },
     {
-      "title": "Liam Nachawati Takes First at IAME EuroCup in Le Mans",
-      "summary": "/PRNewswire/ -- Liam Nachawati is finishing his first season in OKJ and X30 Junior karting with a surge of momentum, taking first place Sunday at the IAME...",
-      "body": "",
-      "url": "https://www.prnewswire.com/news-releases/liam-nachawati-takes-first-at-iame-eurocup-in-le-mans-302908790.html",
-      "source": "PR Newswire",
-      "published": "2026-10-14T16:51:00+01:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "",
-      "sources": [],
-      "id": "pr-50d593aa040edc",
-      "tag": "PRESS RELEASE"
-    },
-    {
       "title": "Indian prodigy Atiqa Mir joins Kart Republic, a launchpad for F1 stars - The Economic Times",
       "summary": "Indian prodigy Atiqa Mir joins Kart Republic,",
       "url": "https://m.economictimes.com/news/sports/indian-prodigy-atiqa-mir-joins-kart-republic-a-launchpad-for-f1-stars/articleshow/134882359.cms",
@@ -1638,71 +1378,17 @@
       "tag": "LIVE"
     },
     {
-      "title": "Motorsports: Atiqa Mir signs with Dino Chiesa's Kart Republic - Indian Sports Home",
-      "summary": "Motorsports:",
-      "url": "https://thebridge.in/motorsport/atiqa-mir-signs-kart-republic-57999",
-      "source": "Indian Sports Home",
-      "published": "2026-10-12T07:00:00+00:00",
-      "country": "India",
-      "continent": "Asia",
+      "title": "Product Spotlight: Kart CRG USA – FWD Steering Wheel - eKartingNews",
+      "summary": "Product Spotlight: Kart CRG USA –",
+      "url": "https://www.ekartingnews.com/2026/09/14/product-spotlight-kart-crg-usa-fwd-steering-wheel/",
+      "source": "eKartingNews",
+      "published": "2026-09-14T07:00:00+00:00",
+      "country": "United States",
+      "continent": "North America",
       "image": "",
       "sources": [],
-      "id": "c271381aed5fe6",
+      "id": "29989b3de78c88",
       "tag": "LIVE"
-    },
-    {
-      "title": "Go-kart racing at AusKarts Port Melbourne - 7NEWS",
-      "summary": "Go-kart",
-      "url": "https://7news.com.au/video/news/go-kart-racing-at-auskarts-port-melbourne-bc-6406223378112",
-      "source": "7NEWS",
-      "published": "2026-10-04T07:00:00+00:00",
-      "country": "Australia",
-      "continent": "Oceania",
-      "image": "https://images.7news.com.au/publication/6406223378112/843420fb17027bf9146c7b079d77c80174da203b.jpg",
-      "sources": [],
-      "id": "2109b3de668b4b",
-      "tag": "LIVE"
-    },
-    {
-      "title": "2026 AKC ROUND 5 – PROVISIONAL ENTRY LIST - Karting Australia",
-      "summary": "2026 AKC ROUND 5 –",
-      "url": "https://www.karting.net.au/akc-round-5-provisional-entry-list/",
-      "source": "Karting Australia",
-      "published": "2026-09-30T07:00:00+00:00",
-      "country": "Australia",
-      "continent": "Oceania",
-      "image": "https://kartingaustralia.mymedia.delivery/1024x683/p/o/wp-content/uploads/2026/09/2026_AKC_Rd4_PaceImages_16891-Web.jpg",
-      "sources": [],
-      "id": "8aac6cb7b9209a",
-      "tag": "LIVE"
-    },
-    {
-      "title": "Max Verstappen dépasse les 100 karts en 14 tours dans la vidéo « Max vs 100 » de Red Bull",
-      "summary": "/PRNewswire/ -- L",
-      "body": "",
-      "url": "https://www.prnewswire.com/news-releases/max-verstappen-depasse-les-100-karts-en-14-tours-dans-la-video--max-vs-100--de-red-bull-302882693.html",
-      "source": "PR Newswire",
-      "published": "2026-09-17T23:33:00+01:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "https://mmx.prnewswire.com/media/MS1990846/Red-Bull-Max-Verstappen.jpg?id=OA2955953&p=facebook",
-      "sources": [],
-      "id": "pr-0ba15f3e2d5e31",
-      "tag": "PRESS RELEASE"
-    },
-    {
-      "title": "K1 Speed Opens Cleveland Indoor Go-Karting Facility",
-      "summary": "/PRNewswire/ -- K1 Speed, the world",
-      "body": "",
-      "url": "https://www.prnewswire.com/news-releases/k1-speed-opens-cleveland-indoor-go-karting-facility-302865526.html",
-      "source": "PR Newswire",
-      "published": "2026-09-01T14:00:00+01:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "https://mmx.prnewswire.com/media/MS1979057/ClevelandAvonGoKarting.jpg?id=OA2921994&p=facebook",
-      "sources": [],
-      "id": "pr-b9bf51174298d3",
-      "tag": "PRESS RELEASE"
     },
     {
       "title": "Birelart concludes the 2026 FIA Karting European Championship - Kartcom",
@@ -1744,6 +1430,19 @@
       "tag": "LIVE"
     },
     {
+      "title": "Another record in Sarno with 355 entrants in the Italian ACI Karting Championship. Bertuca at the start, but with Tony Kart - ACI Sport",
+      "summary": "Another record in Sarno with 355 entrants in the Italian ACI Karting Championship. Bertuca at the start,",
+      "url": "https://www.acisport.it/en/CIK/news/2026/127430/another-record-in-sarno-with-355-entrants-in-the-italian-aci-karting-championship.-bertuca-at-the-start,-but-with-tony-kart",
+      "source": "ACI Sport",
+      "published": "2026-07-27T13:02:42+00:00",
+      "country": "Italy",
+      "continent": "Europe",
+      "image": "/public/2026%2Fimg%2FCIK%2FSarno%2Fnotizie%2Fsarno%5F2025%5Fph%2Dsportinphoto%5F178%2Dx4%2Ejpg",
+      "sources": [],
+      "id": "8b678e75330080",
+      "tag": "LIVE"
+    },
+    {
       "title": "Kart Republic crowned 2026 KZ European Vice-Champion with Danilo Albanese - Kartcom",
       "summary": "Kart",
       "url": "https://www.kartcom.com/en/pressrel/kart-republic-crowned-2026-kz-european-vice-champion-with-danilo-albanese/",
@@ -1770,18 +1469,17 @@
       "tag": "LIVE"
     },
     {
-      "title": "K1 Speed Opens Thornton Indoor Amusement Center, Featuring a Multi-Level Go-Kart Track",
-      "summary": "/PRNewswire/ -- K1 Speed, the world",
-      "body": "",
-      "url": "https://www.prnewswire.com/news-releases/k1-speed-opens-thornton-indoor-amusement-center-featuring-a-multi-level-go-kart-track-302782101.html",
-      "source": "PR Newswire",
-      "published": "2026-05-26T17:40:00+01:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "https://mma.prnewswire.com/media/2988016/Thornton_GoKart_Track.jpg?p=facebook",
+      "title": "Tony Kart: Solid Performance in Genk at the European KZ-KZ2 Championship - eKartingNews",
+      "summary": "Tony Kart:",
+      "url": "https://www.ekartingnews.com/2026/05/28/tony-kart-solid-performance-in-genk-at-the-european-kz-kz2-championship/",
+      "source": "eKartingNews",
+      "published": "2026-05-28T07:00:00+00:00",
+      "country": "Belgium",
+      "continent": "Europe",
+      "image": "",
       "sources": [],
-      "id": "pr-6c5a8ad8e7ec97",
-      "tag": "PRESS RELEASE"
+      "id": "51c6c33080c203",
+      "tag": "LIVE"
     },
     {
       "title": "European Championship in Genk: The Vortex Era in KZ Gives Way to TM Within the Official Tony Kart Team - Kartcom",
@@ -1807,6 +1505,19 @@
       "image": "/public/2023%2Fimg%2FCIK%2FMixed%2Fnotizie%2Fakm%5Fantonelli%2Ejpg",
       "sources": [],
       "id": "623e94f8e0bfb3",
+      "tag": "LIVE"
+    },
+    {
+      "title": "Victory Already in Sight for Kart Republic - eKartingNews",
+      "summary": "Victory",
+      "url": "https://www.ekartingnews.com/2026/01/28/victory-already-in-sight-for-kart-republic/",
+      "source": "eKartingNews",
+      "published": "2026-01-28T08:00:00+00:00",
+      "country": "Global",
+      "continent": "Global",
+      "image": "",
+      "sources": [],
+      "id": "c3acb6900a50e6",
       "tag": "LIVE"
     },
     {
@@ -1859,58 +1570,6 @@
       "image": "",
       "sources": [],
       "id": "67f1004873a4b2",
-      "tag": "LIVE"
-    },
-    {
-      "title": "Korus created after Tatuus buys kart brands Birel ART and Kart Republic - Formula Scout",
-      "summary": "Korus",
-      "url": "https://formulascout.com/tatuus-buys-top-kart-brands-birel-art-and-kart-republic/135759",
-      "source": "Formula Scout",
-      "published": "2025-10-29T07:00:00+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "http://formulascout.com/wp-content/uploads/2023/12/vasile.jpeg",
-      "sources": [],
-      "id": "886c07a8baf969",
-      "tag": "LIVE"
-    },
-    {
-      "title": "AKM Motorsport chooses Parolin to power its karting division - parolinracing.com",
-      "summary": "AKM",
-      "url": "https://www.parolinracing.com/akm-motorsport-chooses-parolin-to-power-its-karting-division/",
-      "source": "parolinracing.com",
-      "published": "2025-10-22T07:00:00+00:00",
-      "country": "Global",
-      "continent": "Global",
-      "image": "https://www.parolinracing.com/wp/wp-content/uploads/2025/10/3-2025_AKM_MOTORSPORT_420x280_evidenza.jpg",
-      "sources": [],
-      "id": "11c822d2f25bad",
-      "tag": "LIVE"
-    },
-    {
-      "title": "Karting news: Australia’s top karting stars head to Dubbo for State Titles - Speedcafe.com",
-      "summary": "Karting news:",
-      "url": "https://speedcafe.com/karting-news-2025-dubbo-state-championship-fight-battle-stars/",
-      "source": "Speedcafe.com",
-      "published": "2025-09-25T07:00:00+00:00",
-      "country": "Australia",
-      "continent": "Oceania",
-      "image": "https://speedcafe.com/wp-content/uploads/2025/09/61463125_2645884808755570_3987036394487808000_o.jpg",
-      "sources": [],
-      "id": "12efe27e7393c6",
-      "tag": "LIVE"
-    },
-    {
-      "title": "Kart Republic’s dominance faces Australian challenge in Sweden - Speedcafe.com",
-      "summary": "Kart",
-      "url": "https://speedcafe.com/karting-news-kristianstad-world-championship-kart-republic-dominance-australian-challengers/",
-      "source": "Speedcafe.com",
-      "published": "2025-09-09T07:00:00+00:00",
-      "country": "Australia",
-      "continent": "Oceania",
-      "image": "https://speedcafe.com/wp-content/uploads/2025/09/Christian-Costoya.jpg",
-      "sources": [],
-      "id": "486e5cdfe8be4a",
       "tag": "LIVE"
     }
   ]
